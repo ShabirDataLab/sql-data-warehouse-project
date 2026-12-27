@@ -1,7 +1,7 @@
 # sql-data-warehouse-project
 Building a data warehouse with MYSQL Server, including ETL Processes, data modelling, and Analytics
 
-###Project Overview
+### Project Overview
 This project focuses on designing and building a relational data warehouse using MySQL Server to consolidate, clean, and structure e-commerce data for a Nairobi-based online retailer specializing in electronics, home goods, fashion, and beauty (priced in KES).
 Following an ELT (Extract, Load, Transform) and Medallion-style workflow, raw CSV extracts are ingested into unconstrained staging tables (Bronze layer) and transformed via automated SQL scripts and stored procedures into clean, normalized, and relationship-enforced production tables (Silver/Gold layer).
 
@@ -34,5 +34,5 @@ Following an ELT (Extract, Load, Transform) and Medallion-style workflow, raw CS
 -- This project is licensed under the MIT License 
 
 
-###About Me
+### About Me
 -- Aspiring Data Engineer passionate about building clean, scalable data pipelines and turning messy real-world datasets into reliable, analytics-ready systems using SQL and Python.
