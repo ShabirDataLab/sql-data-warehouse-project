@@ -15,8 +15,8 @@ Following an ELT (Extract, Load, Transform) and Medallion-style workflow, raw CS
 ### Data Architecture & Specifications
 
 **Data Sources
--- Format: Three flat CSV extracts (customers, orders, and products) representing transactional and master retail data.
--- Domain: Retail catalog spanning Electronics, Home Goods, Fashion, and Beauty, with all monetary figures denominated in Kenyan Shillings (KES).
+--Format: Three flat CSV extracts (customers, orders, and products) representing transactional and master retail data.
+--Domain: Retail catalog spanning Electronics, Home Goods, Fashion, and Beauty, with all monetary figures denominated in Kenyan Shillings (KES).
 
 **Data Quality & Transformation Rules: Raw data is loaded into VARCHAR (255) staging tables (stg_customers, stg_orders, stg_products) before undergoing programmatic cleaning.
 
