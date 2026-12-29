@@ -23,6 +23,7 @@ Following an ELT (Extract, Load, Transform) and Medallion-style workflow, raw CS
 **Data Quality & Transformation Rules: Raw data is loaded into VARCHAR (255) staging tables (stg_customers, stg_orders, stg_products) before undergoing programmatic cleaning.
 
 ** Data Integration & Schema Design
+
 The cleaned tables follow a relational structure centered on order transactions
 
 -- customers (1) → (Many) orders (linked via customer_id)
@@ -32,7 +33,9 @@ The cleaned tables follow a relational structure centered on order transactions
 -- Orphan records are audited and resolved prior to applying PRIMARY KEY and FOREIGN KEY constraints.
 
 ** Project Scope
+
 -- In Scope: Database schema design, raw data ingestion into staging tables, SQL data profiling, automated transformation logic via MySQL Stored Procedures, and referential integrity enforcement.
+
 -- Out of Scope: Live API ingestion, front-end web application development, and real-time streaming pipelines.
 
 ** License
