@@ -20,7 +20,9 @@ Following an ELT (Extract, Load, Transform) and Medallion-style workflow, raw CS
 
 --Domain: Retail catalog including electronics and home Goods, with all monetary figures denominated in Kenyan Shillings (KES).
 
-**Data Quality & Transformation Rules: Raw data is loaded into VARCHAR (255) staging tables (stg_customers, stg_orders, stg_products) before undergoing programmatic cleaning.
+**Data Quality & Transformation Rules: 
+
+Raw data is loaded into VARCHAR (255) staging tables (stg_customers, stg_orders, stg_products) before undergoing programmatic cleaning.
 
 ** Data Integration & Schema Design
 
