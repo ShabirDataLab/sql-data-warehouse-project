@@ -1,5 +1,5 @@
 ### sql-data-warehouse-project
-Building a data warehouse with MYSQL Server, including ETL Processes, data modelling, and Analytics
+Building a data warehouse with MYSQL Server, including ETL Processes, data modelling, and analytics
 
 ### Project Overview
 This project focuses on designing and building a relational data warehouse using MySQL Server to consolidate, clean, and structure e-commerce data for a Nairobi-based online retailer specializing in electronics and home goods (priced in KES).
